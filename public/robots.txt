@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://halopixels.com/sitemap.xml 
